@@ -1,0 +1,23 @@
+===============================================
+ Automated Backup
+ Source: /mnt/e/devops/folder1
+ Destination: /mnt/e/devops/folder2/folder1_backup_2026-07-28_19-49-49.tar.gz
+===============================================
+
+Backup created: /mnt/e/devops/folder2/folder1_backup_2026-07-28_19-49-49.tar.gz
+Size: 0
+
+------ Cleaning up backups older tahn 7 days -----
+No old backups to delete.
+
+----- Syncing to remote destination -----
+sending incremental file list
+folder1_backup_2026-07-28_19-49-49.tar.gz
+
+sent 319 bytes  received 35 bytes  708.00 bytes/sec
+total size is 178  speedup is 0.50
+Synced successfully to /mnt/e/devops/folder3
+
+======================================
+ Backup complete
+======================================
